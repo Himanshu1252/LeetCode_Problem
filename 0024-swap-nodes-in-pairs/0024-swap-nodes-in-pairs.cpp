@@ -11,27 +11,34 @@
 class Solution {
 public:
     ListNode* swapPairs(ListNode* head) {
-        ListNode dummy(0);
-        dummy.next = head;
-
-        ListNode* prev = &dummy;
-
-        while (prev->next != NULL &&
-               prev->next->next != NULL) {
-
-            ListNode* first = prev->next;
-            ListNode* second = first->next;
-
-            // Swap the pair
-            first->next = second->next;
-            second->next = first;
-            prev->next = second;
-
-            // Move to the next pair
-            prev = first;
+        if(head == NULL || head->next == NULL){
+            return head;
         }
+        ListNode* first = head;
+        ListNode* sec = head->next;
+        ListNode* prev = NULL;
 
-        return dummy.next;
+        while(first != NULL && sec != NULL){
+            ListNode* third = sec->next;
+            sec->next = first;
+            first->next = third;
+            if(prev != NULL){
+                 prev->next = sec;
+            }
+            else{
+                head = sec;
+            }
+
+            prev = first;
+            first = third;
+            if(third != NULL){
+                sec = third->next;
+            }
+            else{
+                sec = NULL;
+            }
+        }
+        return head;
     }
 };
 
