@@ -1,21 +1,26 @@
 class Solution {
 public:
     vector<int> sortArrayByParityII(vector<int>& nums) {
-        sort(nums.begin(),nums.end());
-        int even = 0;
-        int odd = 1;
-        vector<int> ans(nums.size());
-        for(int i = 0;i < nums.size();i++){
-            if(nums[i]%2 == 0){
-               ans[even] = nums[i];
-               even += 2;
+
+        int i = 0;
+        int j = 1;
+
+        while(i < nums.size() && j < nums.size()) {
+
+            if(nums[i] % 2 == 0) {
+                i += 2;
             }
-            else{
-                ans[odd] = nums[i];
-                odd += 2;
+            else if(nums[j] % 2 != 0) {
+                j += 2;
+            }
+            else {
+                swap(nums[i], nums[j]);
+                i += 2;
+                j += 2;
             }
         }
-        return ans;
+
+        return nums;
     }
 };
 
