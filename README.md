@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1748-sum-of-unique-elements) |
 | [1929-concatenation-of-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2256-minimum-average-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2965-find-missing-and-repeated-values](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2965-find-missing-and-repeated-values) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2256-minimum-average-difference) |
 ## Ternary Search
 |  |
 | ------- |
