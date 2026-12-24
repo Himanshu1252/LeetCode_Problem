@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0371-sum-of-two-integers) |
@@ -406,4 +407,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0094-binary-tree-inorder-traversal) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
