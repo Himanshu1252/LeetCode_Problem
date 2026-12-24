@@ -1,7 +1,11 @@
 class Solution {
 public:
     int bulbSwitch(int n) {
-       return sqrt(n); 
+       int i = 1;
+       while(i*i <= n){
+        i++;
+       }
+       return i-1;
 
 
     //TLE SOLUTION:
