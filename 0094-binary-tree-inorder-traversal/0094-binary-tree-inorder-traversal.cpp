@@ -13,8 +13,7 @@ class Solution {
 public:
     vector<int> ans;
     void solve(TreeNode* root){
-        TreeNode* temp = root;
-        if(temp == NULL){
+        if(root == NULL){
             return;
         }
         solve(root->left);
