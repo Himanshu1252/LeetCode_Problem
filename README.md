@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1748-sum-of-unique-elements) |
 | [1929-concatenation-of-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1929-concatenation-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2295-replace-elements-in-an-array) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1394-find-lucky-integer-in-an-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1748-sum-of-unique-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2295-replace-elements-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2965-find-missing-and-repeated-values) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1394-find-lucky-integer-in-an-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1748-sum-of-unique-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Recursion
 |  |
 | ------- |
@@ -221,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/0796-rotate-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1927-sum-game](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/1927-sum-game) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/2390-removing-stars-from-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Himanshu1252/LeetCode_Problem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
